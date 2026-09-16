@@ -1,0 +1,20 @@
+# 编译产物
+/cm
+/bin/
+*.exe
+
+# 依赖
+vendor/
+
+# 密钥与本地配置（切勿提交真实的 Key）
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+logs/
+
+# 测试 / 覆盖率
+coverage.out
+*.test
